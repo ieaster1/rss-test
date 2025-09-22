@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<rss version="2.0">
+  <channel>
+    <title>Comcal</title>
+    <link>https://www.myaccess.ca</link>
+    <description>Comcal PSAs for R</description>
+    <lastBuildDate>Mon, 22 Sep 2025 17:00:30 GMT</lastBuildDate>
+    
+    <item>
+      <title>PSA: p278209-3516101765</title>
+      <guid isPermaLink="false">p278209-3516101765</guid>
+      <pubDate>Mon, 22 Sep 2025 17:00:30 GMT</pubDate>
+      <enclosure url="http://comcal.accesscomm.ca/beta/main/app/psa_resources/spool/p278209-3516101765.png" type="image/png" length="0" />
+      <description>PSA image content</description>
+    </item>
+    
+    <item>
+      <title>PSA: p278210-3516101772</title>
+      <guid isPermaLink="false">p278210-3516101772</guid>
+      <pubDate>Mon, 22 Sep 2025 17:00:30 GMT</pubDate>
+      <enclosure url="http://comcal.accesscomm.ca/beta/main/app/psa_resources/spool/p278210-3516101772.png" type="image/png" length="0" />
+      <description>PSA image content</description>
+    </item>
+    
+    <item>
+      <title>PSA: p278211-3516101778</title>
+      <guid isPermaLink="false">p278211-3516101778</guid>
+      <pubDate>Mon, 22 Sep 2025 17:00:30 GMT</pubDate>
+      <enclosure url="http://comcal.accesscomm.ca/beta/main/app/psa_resources/spool/p278211-3516101778.png" type="image/png" length="0" />
+      <description>PSA image content</description>
+    </item>
+    
+  </channel>
+</rss>
